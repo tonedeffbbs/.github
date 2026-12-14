@@ -1,19 +1,8 @@
 <div align="center">
 
-# ToneDeff BBS
+[![ToneDeff BBS — Bringing back the handshake](./banner.svg)](https://tonedeffbbs.com)
 
-```text
-ATDT TONEDEFF
-CONNECT 2400
-```
-
-### Bringing back the handshake.
-
-**Modern engineering. Classic experience. Minimal footprint.**
-
-[![Website](https://img.shields.io/badge/Website-tonedeffbbs.com-AAFF00?style=for-the-badge&labelColor=111111)](https://www.tonedeffbbs.com)
-![Status](https://img.shields.io/badge/Status-In%20Development-AAFF00?style=for-the-badge&labelColor=111111)
-![Go](https://img.shields.io/badge/Built%20with-Go-AAFF00?style=for-the-badge&labelColor=111111)
+[**tonedeffbbs.com**](https://tonedeffbbs.com)
 
 </div>
 
@@ -23,7 +12,7 @@ Before social media, before the modern web, there were bulletin board systems. W
 
 ToneDeff is a modern, self-hosted BBS platform built in Go, inspired by that experience and designed for today's hardware.
 
-Not a museum piece. Not another social network. A BBS.
+**Not a museum piece. Not another social network. A BBS.**
 
 ## What we're building
 
@@ -62,12 +51,4 @@ Follow this organization and visit **[tonedeffbbs.com](https://tonedeffbbs.com)*
 
 ---
 
-<div align="center">
-
-**The connection is just beginning.**
-
-```text
-NO CARRIER? TRY AGAIN.
-```
-
-</div>
+![The connection is just beginning](./footer.svg)
