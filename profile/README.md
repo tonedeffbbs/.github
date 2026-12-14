@@ -11,7 +11,7 @@ CONNECT 2400
 
 **Modern engineering. Classic experience. Minimal footprint.**
 
-[![Website](https://img.shields.io/badge/Website-tonedeffbbs.com-AAFF00?style=for-the-badge&labelColor=111111)](https://tonedeffbbs.com)
+[![Website](https://img.shields.io/badge/Website-tonedeffbbs.com-AAFF00?style=for-the-badge&labelColor=111111)](https://www.tonedeffbbs.com)
 ![Status](https://img.shields.io/badge/Status-In%20Development-AAFF00?style=for-the-badge&labelColor=111111)
 ![Go](https://img.shields.io/badge/Built%20with-Go-AAFF00?style=for-the-badge&labelColor=111111)
 
